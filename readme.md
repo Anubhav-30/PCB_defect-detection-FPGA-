@@ -48,7 +48,7 @@ All Verilog HDL implementation files are organized inside the `codes/` directory
 ### 1. Normal State (`NORMAL`)
 The live grayscale feed streams uninterrupted to the display when the inspected SMD region matches the golden reference layout.
 <p align="center">
-  <img src="hdmi_normal.jpeg" width="85%" alt="PCB.VISION Labeled Hardware Setup">
+  <img src="docs/hdmi_normal.jpeg" width="85%" alt="PCB.VISION Labeled Hardware Setup">
 </p>
 
 ### 2. Defect Flagged State (`DEFECT FLAGGED`)
