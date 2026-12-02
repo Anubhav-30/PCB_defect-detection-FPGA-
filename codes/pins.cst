@@ -1,0 +1,36 @@
+// Clock Source
+IO_LOC "sys_clk" 52;
+IO_PORT "sys_clk" IO_TYPE=LVCMOS33;
+
+// Onboard Buttons
+IO_LOC "btn_ref" 3;
+IO_PORT "btn_ref" IO_TYPE=LVCMOS33;
+IO_LOC "btn_save" 4;
+IO_PORT "btn_save" IO_TYPE=LVCMOS33;
+
+
+// OV7670 Camera Connections
+IO_LOC "cam_data[7]" 34;
+IO_LOC "cam_data[6]" 76;
+IO_LOC "cam_data[5]" 77;
+IO_LOC "cam_data[4]" 26;
+IO_LOC "cam_data[3]" 27;
+IO_LOC "cam_data[2]" 28;
+IO_LOC "cam_data[1]" 33;
+IO_LOC "cam_data[0]" 63;
+IO_LOC "cam_pclk" 40;
+IO_LOC "cam_href" 25;
+IO_LOC "cam_vsync" 42;
+IO_LOC "cam_xclk" 35;
+IO_LOC "cam_siod" 51;
+IO_LOC "cam_sioc" 31; 
+// Tang Nano 9K on-board HDMI connector -- add these lines to your existing .cst
+// (the *_n ports are driven automatically by TLVDS_OBUF; list only the P pin with "P,N")
+IO_LOC "tmds_clk_p" 69,68;
+IO_PORT "tmds_clk_p" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_d_p[0]" 71,70;
+IO_PORT "tmds_d_p[0]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_d_p[1]" 73,72;
+IO_PORT "tmds_d_p[1]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_d_p[2]" 75,74;
+IO_PORT "tmds_d_p[2]" PULL_MODE=NONE DRIVE=8;
