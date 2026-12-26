@@ -6,7 +6,7 @@ A real-time, hardware-accelerated PCB defect inspection system built on a **Sipe
 
 ## 🚀 Live Interactive 3D Simulation & Demo
 Explore the interactive 3D hardware rig and real-time FPGA pipeline simulator directly in your browser:
-👉 **[View Live 3D Simulation](https://ubiquitous-sfogliatella-6075e0.netlify.app//)**
+👉 **[View Live 3D Simulation](https://gregarious-starlight-466e79.netlify.app/)**
 
 ---
 
